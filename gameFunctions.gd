@@ -6,3 +6,4 @@
 # at some lvl, other guests will be able to take ur ingredients
 # overfilling the pot has concequences (add pot fill lvl)
 # more ingredients added = more points, burnt ones lose points
+# have markers on top of ingredients (little bubbles and timer)

@@ -18,3 +18,7 @@ position = Vector2(48, 8)
 
 [node name="ingredient" parent="." unique_id=295567820 instance=ExtResource("3_olh0b")]
 position = Vector2(0, 64)
+
+[node name="Timer" type="Timer" parent="." unique_id=1978044138]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

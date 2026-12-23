@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://df5l26ctbomir"]
+
+[ext_resource type="Script" uid="uid://b3ankgmamm4to" path="res://scripts/starting.gd" id="1_osrhh"]
+
+[node name="starting" type="Node2D" unique_id=2011562108]
+script = ExtResource("1_osrhh")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1301618134]
+custom_minimum_size = Vector2(1280, 720)
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=1940266899]
+offset_top = 40.0
+offset_right = 1280.0
+offset_bottom = 177.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 100
+text = "MeowPot"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=709498232]
+offset_left = 416.0
+offset_top = 208.0
+offset_right = 872.0
+offset_bottom = 304.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Start"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

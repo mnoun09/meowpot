@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://vl8u7xe7k6ae"]
+
+[ext_resource type="Script" uid="uid://dic1whkw2ampp" path="res://scripts/ingredient_pot.gd" id="1_cc1k4"]
+[ext_resource type="Texture2D" uid="uid://cw4ixo0xdw871" path="res://icon.svg" id="1_wd2fl"]
+
+[node name="ingredientPot" type="Node2D" unique_id=1385999525]
+script = ExtResource("1_cc1k4")
+
+[node name="Button" type="Button" parent="." unique_id=2038032047]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = 171.0
+offset_top = 151.0
+offset_right = 337.0
+offset_bottom = 322.0
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1218505819]
+position = Vector2(791.99994, 455)
+scale = Vector2(1.328125, 1.328125)
+texture = ExtResource("1_wd2fl")
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]

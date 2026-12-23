@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dq5gl02ua1pmj"]
+
+[ext_resource type="Texture2D" uid="uid://cw4ixo0xdw871" path="res://icon.svg" id="1_hcmvv"]
+
+[node name="soupPot" type="Node2D" unique_id=111323825]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=986965666]
+position = Vector2(607, 351.00003)
+scale = Vector2(6.2265625, 3.3203125)
+texture = ExtResource("1_hcmvv")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1045701503]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=452732933]
+position = Vector2(607, 351.00003)
+scale = Vector2(6.2265625, 3.3203125)
+polygon = PackedVector2Array(59.1, -64, -59, -64, -63.8, -59, -64, 61, -60.3, 64, 59.6, 64, 63.9, 59, 64, -61.1)

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bfbgtx2hfksqs"]
+
+[ext_resource type="Script" uid="uid://e338gotmv5fk" path="res://scripts/ingredient.gd" id="1_ssx0k"]
+
+[node name="ingredient" type="Node2D" unique_id=295567820]
+script = ExtResource("1_ssx0k")
+
+[node name="Button" type="Button" parent="." unique_id=192792824]
+offset_left = 48.0
+offset_top = 32.0
+offset_right = 175.0
+offset_bottom = 163.0
+
+[node name="Timer" type="Timer" parent="." unique_id=980500565]
+one_shot = true
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dwqsrlrwqfx0m"]
+
+[ext_resource type="Script" uid="uid://bulut7blnjdqu" path="res://stopwatch.gd" id="1_srplv"]
+
+[node name="stopwatch" type="Node2D" unique_id=1023904475]
+script = ExtResource("1_srplv")

@@ -1,32 +1,20 @@
 [gd_scene format=3 uid="uid://dlpyfejyvlrfq"]
 
-[ext_resource type="Texture2D" uid="uid://cw4ixo0xdw871" path="res://icon.svg" id="1_02ppr"]
+[ext_resource type="Script" uid="uid://h2ynjv5gr23b" path="res://scripts/table.gd" id="1_eotx8"]
+[ext_resource type="PackedScene" uid="uid://dq5gl02ua1pmj" path="res://scenes/soup_pot.tscn" id="2_x8522"]
+[ext_resource type="PackedScene" uid="uid://bfbgtx2hfksqs" path="res://scenes/ingredient.tscn" id="3_olh0b"]
 
 [node name="Table" type="Node2D" unique_id=1684180514]
+script = ExtResource("1_eotx8")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1746374780]
+[node name="background" type="ColorRect" parent="." unique_id=1746374780]
 offset_right = 1280.0
 offset_bottom = 720.0
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=126911060]
-position = Vector2(637, 358)
-scale = Vector2(5.2812486, 3.2734377)
-texture = ExtResource("1_02ppr")
+[node name="soupPot" parent="." unique_id=111323825 instance=ExtResource("2_x8522")]
+position = Vector2(48, 8)
 
-[node name="Icon2" type="Sprite2D" parent="." unique_id=244044437]
-position = Vector2(124, 195)
-texture = ExtResource("1_02ppr")
-
-[node name="Icon3" type="Sprite2D" parent="." unique_id=1610337679]
-position = Vector2(124, 473)
-texture = ExtResource("1_02ppr")
-
-[node name="Icon4" type="Sprite2D" parent="." unique_id=311524904]
-position = Vector2(1152, 197)
-texture = ExtResource("1_02ppr")
-
-[node name="Icon5" type="Sprite2D" parent="." unique_id=108216421]
-position = Vector2(1155, 488)
-texture = ExtResource("1_02ppr")
+[node name="ingredient" parent="." unique_id=295567820 instance=ExtResource("3_olh0b")]
+position = Vector2(0, 64)

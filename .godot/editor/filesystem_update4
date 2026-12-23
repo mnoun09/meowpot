@@ -1,1 +1,6 @@
-res://scenes/table.tscn
+res://gameFunctions.gd
+res://scenes/ingredient_pot.gd
+res://scenes/ingredient_pot.tscn
+res://scripts/table.gd
+res://scenes/ingredient.gd
+res://scenes/ingredient.tscn

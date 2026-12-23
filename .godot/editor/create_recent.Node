@@ -1,2 +1,9 @@
+Button
+Timer
+Control
+Label
+StaticBody2D
+Area2D
+CollisionShape2D
 ColorRect
 CanvasLayer
